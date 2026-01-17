@@ -1,0 +1,13 @@
+questions:
+  JAVA:
+    EASY:
+      - question: "What is OOP?"
+        expectedAnswer: "Object-Oriented Programming"
+        keywords: ["object", "class"]
+        maxScore: 5
+
+    MEDIUM:
+      - question: "Explain polymorphism."
+        expectedAnswer: "Ability to take multiple forms"
+        keywords: ["polymorphism", "inheritance"]
+        maxScore: 10

@@ -1,0 +1,80 @@
+{
+  "groups": [
+    {
+      "name": "engine",
+      "type": "com.credo.eos.config.EngineConfigProperties",
+      "sourceType": "com.credo.eos.config.EngineConfigProperties"
+    },
+    {
+      "name": "engine.adaptive",
+      "type": "com.credo.eos.config.EngineConfigProperties$Adaptive",
+      "sourceType": "com.credo.eos.config.EngineConfigProperties",
+      "sourceMethod": "getAdaptive()"
+    },
+    {
+      "name": "engine.adaptive.difficulty",
+      "type": "com.credo.eos.config.EngineConfigProperties$Adaptive$Difficulty",
+      "sourceType": "com.credo.eos.config.EngineConfigProperties$Adaptive",
+      "sourceMethod": "getDifficulty()"
+    },
+    {
+      "name": "engine.assessment",
+      "type": "com.credo.eos.config.EngineConfigProperties$Assessment",
+      "sourceType": "com.credo.eos.config.EngineConfigProperties",
+      "sourceMethod": "getAssessment()"
+    },
+    {
+      "name": "engine.proctoring",
+      "type": "com.credo.eos.config.EngineConfigProperties$Proctoring",
+      "sourceType": "com.credo.eos.config.EngineConfigProperties",
+      "sourceMethod": "getProctoring()"
+    },
+    {
+      "name": "engine.scoring",
+      "type": "com.credo.eos.config.EngineConfigProperties$Scoring",
+      "sourceType": "com.credo.eos.config.EngineConfigProperties",
+      "sourceMethod": "getScoring()"
+    }
+  ],
+  "properties": [
+    {
+      "name": "engine.adaptive.difficulty.easy-threshold",
+      "type": "java.lang.Double",
+      "sourceType": "com.credo.eos.config.EngineConfigProperties$Adaptive$Difficulty"
+    },
+    {
+      "name": "engine.adaptive.difficulty.hard-threshold",
+      "type": "java.lang.Double",
+      "sourceType": "com.credo.eos.config.EngineConfigProperties$Adaptive$Difficulty"
+    },
+    {
+      "name": "engine.adaptive.difficulty.medium-threshold",
+      "type": "java.lang.Double",
+      "sourceType": "com.credo.eos.config.EngineConfigProperties$Adaptive$Difficulty"
+    },
+    {
+      "name": "engine.assessment.max-questions",
+      "type": "java.lang.Integer",
+      "sourceType": "com.credo.eos.config.EngineConfigProperties$Assessment",
+      "defaultValue": 0
+    },
+    {
+      "name": "engine.assessment.min-questions",
+      "type": "java.lang.Integer",
+      "sourceType": "com.credo.eos.config.EngineConfigProperties$Assessment",
+      "defaultValue": 0
+    },
+    {
+      "name": "engine.proctoring.max-violations",
+      "type": "java.lang.Integer",
+      "sourceType": "com.credo.eos.config.EngineConfigProperties$Proctoring",
+      "defaultValue": 0
+    },
+    {
+      "name": "engine.scoring.weights",
+      "type": "java.util.Map<java.lang.String,java.lang.Double>",
+      "sourceType": "com.credo.eos.config.EngineConfigProperties$Scoring"
+    }
+  ],
+  "hints": []
+}

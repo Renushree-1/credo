@@ -1,0 +1,20 @@
+engine:
+  assessment:
+    max-questions: 10
+    min-questions: 5
+
+  adaptive:
+    difficulty:
+      easy-threshold: 4.0
+      medium-threshold: 6.0
+      hard-threshold: 8.5
+
+  proctoring:
+    max-violations: 3
+
+  scoring:
+    weights:
+      COMMUNICATION: 0.30
+      COGNITIVE: 0.25
+      DOMAIN: 0.25
+      PROFESSIONAL: 0.20
